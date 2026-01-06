@@ -1,0 +1,41 @@
+@use "../../styles/mixins.scss" as m;
+
+.field {
+    display: grid;
+    gap: 6px;
+}
+
+.label {
+    font-size: 12px;
+    color: var(--muted);
+}
+
+.input,
+.textarea,
+.select {
+    width: 100%;
+    padding: 10px 12px;
+    border-radius: var(--r-md);
+    border: 1px solid var(--border);
+    background: var(--panel);
+    color: var(--text);
+
+    &:focus-visible {
+        @include m.focusRing;
+    }
+}
+
+.textarea {
+    min-height: 88px;
+    resize: vertical;
+}
+
+.hint {
+    font-size: 12px;
+    color: var(--faint);
+}
+
+.error {
+    font-size: 12px;
+    color: color-mix(in oklab, var(--danger) 75%, var(--text));
+}

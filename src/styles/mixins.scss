@@ -1,0 +1,32 @@
+@mixin focusRing {
+    outline: none;
+    box-shadow: 0 0 0 3px color-mix(in oklab, var(--focus) 65%, transparent);
+}
+
+@mixin panel {
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: var(--r-lg);
+    box-shadow: var(--shadow-1);
+}
+
+@mixin subtleScrollbars {
+    scrollbar-color: color-mix(in oklab, var(--border) 70%, transparent) transparent;
+    scrollbar-width: thin;
+
+    &::-webkit-scrollbar {
+        width: 10px;
+        height: 10px;
+    }
+
+    &::-webkit-scrollbar-thumb {
+        background: color-mix(in oklab, var(--border) 75%, transparent);
+        border-radius: 999px;
+        border: 3px solid transparent;
+        background-clip: content-box;
+    }
+
+    &::-webkit-scrollbar-track {
+        background: transparent;
+    }
+}

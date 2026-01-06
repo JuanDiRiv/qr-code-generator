@@ -1,0 +1,49 @@
+@use "../../styles/mixins.scss" as m;
+
+.wrap {
+    height: 100%;
+    display: grid;
+    grid-template-rows: auto 1fr;
+    gap: var(--s-3);
+    padding: var(--s-4);
+}
+
+.toolbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--s-3);
+}
+
+.panel {
+    height: 100%;
+    display: grid;
+    place-items: center;
+    overflow: auto;
+    border-radius: var(--r-lg);
+    border: 1px solid var(--border);
+    background: var(--panel);
+}
+
+.stage {
+    position: relative;
+    padding: var(--s-6);
+}
+
+.grid {
+    position: absolute;
+    inset: 0;
+    background-image: linear-gradient(to right,
+            color-mix(in oklab, var(--border) 55%, transparent) 1px,
+            transparent 1px),
+        linear-gradient(to bottom,
+            color-mix(in oklab, var(--border) 55%, transparent) 1px,
+            transparent 1px);
+    background-size: 24px 24px;
+    opacity: 0.4;
+    pointer-events: none;
+}
+
+.canvas {
+    transform-origin: top left;
+}

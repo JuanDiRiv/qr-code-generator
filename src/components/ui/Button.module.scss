@@ -1,0 +1,51 @@
+@use "../../styles/mixins.scss" as m;
+
+.button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--s-2);
+    height: 36px;
+    padding: 0 var(--s-3);
+    border-radius: var(--r-md);
+    border: 1px solid var(--border);
+    background: var(--panel-2);
+    color: var(--text);
+    cursor: pointer;
+    user-select: none;
+    white-space: nowrap;
+    box-shadow: var(--shadow-1);
+
+    &:hover {
+        border-color: color-mix(in oklab, var(--border) 70%, var(--accent));
+    }
+
+    &:disabled {
+        opacity: 0.55;
+        cursor: not-allowed;
+    }
+
+    &:focus-visible {
+        @include m.focusRing;
+    }
+}
+
+.primary {
+    background: color-mix(in oklab, var(--accent) 22%, var(--panel-2));
+    border-color: color-mix(in oklab, var(--accent) 40%, var(--border));
+}
+
+.danger {
+    background: color-mix(in oklab, var(--danger) 18%, var(--panel-2));
+    border-color: color-mix(in oklab, var(--danger) 35%, var(--border));
+}
+
+.subtle {
+    background: transparent;
+    box-shadow: none;
+}
+
+.iconOnly {
+    width: 36px;
+    padding: 0;
+}

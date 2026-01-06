@@ -1,0 +1,39 @@
+@use "../../styles/mixins.scss" as m;
+
+.tabs {
+    display: grid;
+    gap: var(--s-2);
+}
+
+.list {
+    display: flex;
+    gap: var(--s-2);
+    padding: 4px;
+    border: 1px solid var(--border);
+    border-radius: var(--r-md);
+    background: var(--panel);
+}
+
+.tab {
+    flex: 1;
+    height: 32px;
+    border-radius: 10px;
+    border: 1px solid transparent;
+    background: transparent;
+    color: var(--muted);
+    cursor: pointer;
+
+    &:focus-visible {
+        @include m.focusRing;
+    }
+}
+
+.active {
+    color: var(--text);
+    border-color: color-mix(in oklab, var(--border) 70%, var(--accent));
+    background: var(--panel-2);
+}
+
+.panel {
+    min-height: 1px;
+}

@@ -1,0 +1,46 @@
+// Dark-only design tokens (no light theme)
+
+$font-sans: var(--font-geist-sans);
+$font-mono: var(--font-geist-mono);
+
+:root {
+    // Surfaces
+    --bg: #0b0f14;
+    --panel: #0f1620;
+    --panel-2: #111b27;
+    --border: #1d2a3a;
+
+    // Text
+    --text: #e7eef8;
+    --muted: #a9b7cb;
+    --faint: #7f91aa;
+
+    // Accents
+    --accent: #60a5fa;
+    --accent-2: #22c55e;
+    --danger: #fb7185;
+
+    // Focus
+    --focus: #93c5fd;
+
+    // Radii
+    --r-sm: 8px;
+    --r-md: 12px;
+    --r-lg: 16px;
+
+    // Spacing
+    --s-1: 4px;
+    --s-2: 8px;
+    --s-3: 12px;
+    --s-4: 16px;
+    --s-5: 20px;
+    --s-6: 24px;
+
+    // Shadows (subtle; avoid heavy glow)
+    --shadow-1: 0 1px 0 rgba(255, 255, 255, 0.04);
+    --shadow-2: 0 12px 40px rgba(0, 0, 0, 0.45);
+
+    // Print
+    --paper: #ffffff;
+    --ink: #000000;
+}

@@ -1,0 +1,44 @@
+@use "../../styles/mixins.scss" as m;
+
+.backdrop {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.6);
+    display: grid;
+    place-items: center;
+    padding: var(--s-6);
+    z-index: 50;
+}
+
+.dialog {
+    width: min(680px, 100%);
+    border-radius: var(--r-lg);
+    border: 1px solid var(--border);
+    background: var(--panel);
+    box-shadow: var(--shadow-2);
+}
+
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: var(--s-4);
+    border-bottom: 1px solid var(--border);
+}
+
+.title {
+    font-size: 14px;
+    color: var(--text);
+}
+
+.body {
+    padding: var(--s-4);
+}
+
+.footer {
+    display: flex;
+    justify-content: flex-end;
+    gap: var(--s-2);
+    padding: var(--s-4);
+    border-top: 1px solid var(--border);
+}

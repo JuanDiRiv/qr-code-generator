@@ -1,0 +1,33 @@
+@use "../../styles/mixins.scss" as m;
+
+.root {
+    display: grid;
+    gap: 6px;
+}
+
+.row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--s-2);
+}
+
+.label {
+    font-size: 12px;
+    color: var(--muted);
+}
+
+.value {
+    font-size: 12px;
+    color: var(--faint);
+    font-family: var(--font-geist-mono);
+}
+
+.input {
+    width: 100%;
+    accent-color: var(--accent);
+
+    &:focus-visible {
+        @include m.focusRing;
+    }
+}
