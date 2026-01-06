@@ -16,6 +16,9 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   title: "QR Studio",
   description: "Create, customize, export, and print professional QR codes.",
+  icons: {
+    icon: [{ url: "/qr.svg", type: "image/svg+xml" }],
+  },
 };
 
 export default function RootLayout({

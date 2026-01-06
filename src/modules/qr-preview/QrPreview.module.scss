@@ -19,7 +19,7 @@
     height: 100%;
     display: grid;
     place-items: center;
-    overflow: auto;
+    overflow: hidden;
     border-radius: var(--r-lg);
     border: 1px solid var(--border);
     background: var(--panel);
@@ -27,7 +27,11 @@
 
 .stage {
     position: relative;
+    width: 100%;
+    height: 100%;
     padding: var(--s-6);
+    display: grid;
+    place-items: center;
 }
 
 .grid {
@@ -46,4 +50,12 @@
 
 .canvas {
     transform-origin: top left;
+}
+
+.layer {
+    position: absolute;
+    inset: 0;
+    display: grid;
+    place-items: center;
+    transform-origin: center;
 }

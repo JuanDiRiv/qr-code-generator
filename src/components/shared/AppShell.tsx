@@ -32,7 +32,6 @@ export function AppShell({
             <aside className={styles.sidebar} aria-label="Primary">
                 <div className={styles.brand}>
                     <div className={styles.title}>QR Studio</div>
-                    <div className={styles.subtitle}>Dark-only · Local-first</div>
                 </div>
 
                 <nav className={styles.nav}>
@@ -50,8 +49,6 @@ export function AppShell({
                         );
                     })}
                 </nav>
-
-                <div className={styles.footer}>Local-first · No backend required</div>
             </aside>
 
             <section className={styles.main}>

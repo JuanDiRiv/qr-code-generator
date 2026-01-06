@@ -80,6 +80,10 @@
 }
 
 @media print {
+    @page {
+        margin: 12mm;
+    }
+
     .wrap {
         display: block;
         height: auto;
@@ -103,15 +107,15 @@
     }
 
     .grid {
-        gap: 0;
+        gap: 12px;
     }
 
     .cell {
-        border: none;
-        padding: 0;
+        border: 1px dashed rgba(0, 0, 0, 0.25);
+        padding: 10px;
     }
 
     .guides {
-        border: none;
+        border: 1px solid rgba(0, 0, 0, 0.25);
     }
 }
